@@ -5,7 +5,7 @@
 - Họ và tên: Giáp Mạnh Tuyên
 - MSSV: 2A202603648
 - Lớp: K5 · L3/L4 · Track2
-- Repo bài nộp: `K5-L3L4-Track2-DAY18-GiapManhTuyen-2A202603648-Data-Pipelines`
+- Repo bài nộp: [GitHub repository](https://github.com/Tanashi-Titus/K5-L3L4-Track2-DAY18-GiapManhTuyen-2A202603648-Data-Pipelines)
 - Commit mã đã kiểm thử: `a230f69` (đã push lên `main`); log core và edge đã chạy lại trong đợt audit.
 - Môi trường: Python 3.13.2, Windows 10; pytest 9.1.1.
 
