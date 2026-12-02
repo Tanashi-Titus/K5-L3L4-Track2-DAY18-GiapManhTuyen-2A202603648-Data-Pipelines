@@ -2,7 +2,7 @@
 
 ## 1. Thông tin
 
-- Họ và tên: Giap Manh Tuyen (theo tên thư mục workspace; xác nhận lại dấu tiếng Việt trước khi nộp)
+- Họ và tên: Giáp Mạnh Tuyên
 - MSSV: 2A202603648
 - Lớp: K5 · L3/L4 · Track2
 - Repo bài nộp: `K5-L3L4-Track2-DAY18-GiapManhTuyen-2A202603648-Data-Pipelines`
